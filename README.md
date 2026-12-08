@@ -16,6 +16,9 @@ i help do zen browser occasionally
 lead infra dev of idktheflag (former)
 founder of team chordjack
 
+
 i lost access to my cloudflare account :-( sad day
-new website url (temporary): togiferretferret.github.io
+new website url (temporary): [https://togiferretferret.github.io](https://togiferretferret.github.io)
+
+
 go team chordjack!!!
